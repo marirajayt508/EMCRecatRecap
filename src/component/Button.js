@@ -7,7 +7,7 @@ export default function Button(props)
 
     const buttonClicked = ()=>{
         const clickedButtonId = props._id; 
-        const clickedButtonAction = buttonContext.filter((_button)=> _button._id == clickedButtonId)[0]
+        const clickedButtonAction = buttonContext.filter((_button)=> _button._id === clickedButtonId)[0]
         clickedButtonAction.buttonEvent()
     }
 

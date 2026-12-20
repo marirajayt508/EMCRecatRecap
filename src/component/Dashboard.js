@@ -11,7 +11,7 @@ export default function Dashboard()
     },[])
     const addtion = ()=>{setCountValue(countValue+1)}
     const subraction = ()=>{
-        if(countValue !=0)
+        if(countValue !==0)
         {
             setCountValue(countValue-1)
         }
